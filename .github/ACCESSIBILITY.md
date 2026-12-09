@@ -13,7 +13,7 @@ I want everyone preparing for MS-700 to be able to read and get around these not
 - **Search:** results are ordinary links you can reach with **Tab**, and a screen reader announces how many results there are as you type.
 - **Screen readers:** each page declares its language and uses landmarks for the header, navigation, search, main content and footer, with a single footer landmark. The previous and next page buttons are a labelled navigation region. Code blocks are read as code, without their line numbers, and the checkboxes in the cheatsheet checklists are named after their item.
 - **Diagrams:** each diagram is named after its section, such as "Diagram: Domain Overview". If JavaScript is off, you see the diagram's text definition instead of an empty box.
-- **Colour and contrast:** page text, links, the footer credit line, code highlighting, the search placeholder and search results meet the WCAG AA contrast ratio of 4.5:1. Links use the Teams purple `#b4a0ff` (6.7:1 on the page) in place of the theme's blue (4.1:1). Links in running text are underlined in their own colour, so they never rely on colour alone.
+- **Colour and contrast:** page text, links, the footer credit line, code highlighting, the search placeholder, search results and every label inside the diagrams meet the WCAG AA contrast ratio of 4.5:1, and diagram lines and arrows reach at least 3:1. Links use the Teams purple `#b4a0ff` (6.7:1 on the page) in place of the theme's blue (4.1:1). Links in running text are underlined in their own colour, so they never rely on colour alone.
 - **Zoom and small screens:** the layout reflows down to 320 pixels wide (the equivalent of 400% zoom) without the page scrolling sideways. On narrow screens the navigation moves into a menu. Diagrams stop shrinking once their labels reach 12 pixels, and scroll inside their own box from there.
 - **One theme:** the site has a single dark theme, so there's no setting to get wrong and no preference is stored in your browser.
 
@@ -30,7 +30,9 @@ I checked the home page, **02 — Teams, Channels, Chats & Apps** and **05 — Q
 
 The same changes also bring over the DP-700 fixes for problems axe doesn't report on these pages: underlined links (1.4.1), button focus outlines (2.4.7), the sidebar credit's place in the Tab order on narrow screens (2.4.3), diagram names (1.1.1) and a minimum diagram text size (1.4.4), the table styling that made some browsers drop table semantics, line numbers read aloud before the code, and search results that weren't announced.
 
-I applied the fixes to the live pages in the browser before publishing them and ran the same check again: axe found no violations at either width, best-practice rules included, and no page scrolled sideways at 320 pixels. I measured the new colours by hand: the credit line is 5.8:1, code comments 4.9:1, the search placeholder 5.2:1 and links 6.7:1 on the page and 7.7:1 in the sidebar.
+axe can't check text and lines inside diagrams, so I measured those by hand on all seven pages: every label against the shape or page behind it, and every line against the page. The labels on the exam weights pie chart were light grey on purple slices (2.0 to 3.9:1), the flowchart lines and arrows were dark grey on the dark page (1.2:1), and one branch of the mind maps on pages 00 to 02 had white labels on light purple (2.6:1).
+
+I applied the fixes to the live pages in the browser before publishing them and ran the same check again: axe found no violations at either width, best-practice rules included, and no page scrolled sideways at 320 pixels. I measured the new colours by hand: the credit line is 5.8:1, code comments 4.9:1, the search placeholder 5.2:1 and links 6.7:1 on the page and 7.7:1 in the sidebar. With the diagrams redrawn in their new colours, every diagram label on all seven pages reaches at least 6.3:1 and every line at least 5.9:1.
 
 Automated tools catch only part of what matters, so treat this as a self-assessment, not a guarantee.
 
@@ -40,8 +42,7 @@ The site is built for current versions of Microsoft Edge, Google Chrome, Mozilla
 
 ## ⚠️ Known Limitations
 
-- **Diagram colours haven't been measured yet.** axe can't check text and lines inside diagrams. The labels on the exam weights pie chart on the home page are light grey on purple slices, at 1.2 to 3.4:1, and the mind maps at the top of each domain page may have similar problems. They're the next thing to fix.
-- **Only three of the seven pages were checked.** The other four use the same layout and fixes, but haven't had their own run.
+- **Only three of the seven pages had a full axe run.** The other four use the same layout and fixes, and their diagrams were measured, but they haven't had their own run.
 - **Not yet tested by a screen-reader user.** The checks above are automated or done by keyboard. Nobody has yet worked through the notes with NVDA, JAWS or VoiceOver.
 - **No automated check runs when the site is built,** so a later change could introduce a problem that stays until the next manual check.
 - **Diagrams are drawn as images.** A screen reader announces each diagram by the name of its section, but it may not be able to follow the diagram box by box, and the diagrams have no separate text description.
