@@ -254,3 +254,89 @@ body .main-content .page-nav-title {
 table          { font-size: 0.875rem; }
 th             { white-space: nowrap; }
 pre.highlight  { border-radius: 0.4rem; }
+
+
+// ══════════════════════════════════════════════════════════════════════
+// ACCESSIBILITY FIXES (WCAG 2.2 AA, December 2026)
+// Ported from the DP-700 notes' audit, in the Teams Purple palette.
+// Plain colours only: theme variables aren't available in this file.
+// ══════════════════════════════════════════════════════════════════════
+
+// 1.4.1: links in running text keep an underline in their own colour, so
+// they don't rely on colour alone (the theme's grey underline is about
+// 1.0:1 on the page, and #b4a0ff is only 1.7:1 against body text).
+a:not([class]),
+a:not([class]):hover {
+  text-decoration-color: currentColor;
+}
+
+// 1.4.3: footer credit line (was #5c5962, 2.2:1; now 5.8:1).
+body .site-credit {
+  color: #a3a0a8;
+}
+
+// 1.4.3: code comments and preprocessor lines in the syntax theme (#63677e
+// is 2.2:1 on the #31343f code background; #9da2b9 is 4.9:1). Diff
+// subheadings (#75715e, 2.5:1) and deletions (#f92672, 3.3:1) get the same
+// treatment (4.9:1 and 5.0:1).
+.highlight .c,
+.highlight .c1,
+.highlight .cm,
+.highlight .cp,
+.highlight .cs,
+.highlight .cd,
+.highlight .ch,
+.highlight .cpf,
+.highlight .gu {
+  color: #9da2b9;
+}
+
+.highlight .gd {
+  color: #ff7a96;
+}
+
+// 1.4.3: characters the highlighter can't parse were #960050 on #1e0010
+// (2.3:1). Show them as plain code instead.
+.highlight .err {
+  color:            inherit;
+  background-color: transparent;
+}
+
+// 1.4.3: search placeholder (#757575, 2.9:1 on the #302d36 search box; now
+// 5.2:1) and the parent-page line in search results, which the theme fades
+// to 50% opacity.
+.search-input::placeholder {
+  color:   #a3a0a8;
+  opacity: 1;
+}
+
+.search-result-doc.search-result-doc-parent {
+  opacity: 1;
+}
+
+.search-result-doc-parent .search-result-doc-title {
+  color: #a3a0a8;
+}
+
+// 2.4.7 / 1.4.11: the theme marks focused buttons only with a faint glow.
+// A solid outline in the link colour is 6.7:1 on the page.
+.btn:focus-visible {
+  outline:        2px solid #b4a0ff;
+  outline-offset: 2px;
+}
+
+// Regions that scroll sideways are made focusable by the script in
+// head_custom.html, so they need a visible focus indicator too.
+[data-a11y-scroll]:focus-visible {
+  outline:        2px solid #b4a0ff;
+  outline-offset: 2px;
+}
+
+// 2.4.3: below 50rem the theme draws the sidebar credit at the bottom of the
+// page while it stays fourth in the Tab order, so it's hidden there. Just
+// the Docs is still credited in the page footer.
+@media (max-width: 49.99rem) {
+  .side-bar .site-footer {
+    display: none;
+  }
+}

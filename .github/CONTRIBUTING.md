@@ -59,6 +59,7 @@ The issue template has five types of report. Pick the one that fits best:
 - **An official source** for any content change, ideally a Microsoft Learn page or the study guide. A report without one can take longer, because I check every change against the documentation before it goes in
 - **Where you saw the setting**, if the report is about one: the Teams admin center, the Microsoft 365 admin center, the Microsoft Entra admin center or PowerShell. The same feature can look different in each
 - **For bugs and device issues:** the steps to reproduce it, what you expected and what happened instead, your device, operating system and browser, and a screenshot if it shows the problem
+- **For an accessibility barrier:** any assistive technology you use, too, and start the title with "Accessibility:". The [accessibility statement](https://github.com/marcogrimaldi29/ms-700-study-notes/blob/main/.github/ACCESSIBILITY.md) lists what helps most
 - **Your proposed wording**, if you have it. With pull requests turned off, this is the most direct way to suggest an edit
 
 ---

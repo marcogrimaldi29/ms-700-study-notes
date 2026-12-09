@@ -130,7 +130,7 @@ These notes are hosted on **GitHub Pages** and published as a searchable website
 
 👉 **[📘 MS-700 Study Notes](https://marcogrimaldi29.com/ms-700-study-notes/)**
 
-The site includes full-text search, Mermaid diagram rendering, and mobile-friendly navigation for on-the-go review. 
+The site includes full-text search, Mermaid diagram rendering, and mobile-friendly navigation for on-the-go review. The [accessibility statement](.github/ACCESSIBILITY.md) explains how the site is built and checked for accessibility, and how to report a barrier. 
 
 These notes are designed to be a structured, exam-focused summary of the most important concepts and services based on the official [Microsoft MS-700 Study Guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-700) and its criteria.
 

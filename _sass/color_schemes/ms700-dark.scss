@@ -1,0 +1,8 @@
+// MS-700 dark scheme: Just the Docs' dark scheme with the repo's Teams
+// purple as the link colour. The theme's $blue-000 (#2c84fa) is 4.1:1 on the
+// page, below the 4.5:1 WCAG 1.4.3 asks for; it showed on the sidebar credit,
+// the skip link and search results. #b4a0ff is 6.7:1 on the page and 7.7:1
+// on the sidebar.
+@import "./color_schemes/dark";
+
+$link-color: #b4a0ff;
