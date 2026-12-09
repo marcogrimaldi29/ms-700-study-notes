@@ -364,10 +364,3 @@ Users can **request** an app that isn't available to them, and admins get a noti
 | Convert an existing SharePoint site into a team | Create team **from existing SharePoint site** |
 | Allow users to upload custom-built apps | Enable **custom apps** in org-wide settings + app setup policy |
 | Control which templates users see when creating teams | **Template policies** |
-
----
-
-[← Previous: Configure & Manage Environment](/ms-700-study-notes/01-configure-manage-environment/){: .btn .btn-outline .fs-5 .mr-2 }
-[Next → 03 — Meetings & Calling](/ms-700-study-notes/03-meetings-and-calling/){: .btn .btn-primary .fs-5 }
-
-[🏠 Home](/ms-700-study-notes/){: .btn .btn-outline .fs-3 }

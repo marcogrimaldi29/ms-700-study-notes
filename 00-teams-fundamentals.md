@@ -264,9 +264,3 @@ Set-TeamChannel -GroupId <GroupId> -CurrentDisplayName "General" -NewDisplayName
 | Teams Architecture Diagrams | [Teams Architecture Overview](https://learn.microsoft.com/en-us/MicrosoftTeams/teams-architecture-solutions-posters) |
 | Teams Licensing | [Teams Licensing Guide](https://learn.microsoft.com/en-us/MicrosoftTeams/teams-add-on-licensing/microsoft-teams-add-on-licensing) |
 | Network Readiness | [Prepare Network for Teams](https://learn.microsoft.com/en-us/MicrosoftTeams/prepare-network) |
-
----
-
-[Next → 01 — Configure & Manage a Teams Environment](/ms-700-study-notes/01-configure-manage-environment/){: .btn .btn-primary .fs-5 }
-
-[🏠 Home](/ms-700-study-notes/){: .btn .btn-outline .fs-3 }
