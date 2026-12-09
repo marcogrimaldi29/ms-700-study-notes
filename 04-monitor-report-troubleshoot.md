@@ -339,10 +339,3 @@ The **Copilot** setting in the meeting policy (**Meetings** → **Meeting polici
 | Copilot is greyed out in one meeting only | Check for **end-to-end encryption** or the organizer setting Copilot to **Off** |
 | Teams fails to launch on many devices | **Teams client health** dashboard → Issues → check the **Insight** |
 | Need logs from a user's client without disturbing them | User's **Client health** tab → **Request client logs** |
-
----
-
-[← Previous: Meetings & Calling](/ms-700-study-notes/03-meetings-and-calling/){: .btn .btn-outline .fs-5 .mr-2 }
-[Next → 05 — Quick Reference Cheatsheet](/ms-700-study-notes/05-quick-reference-cheatsheet/){: .btn .btn-primary .fs-5 }
-
-[🏠 Home](/ms-700-study-notes/){: .btn .btn-outline .fs-3 }

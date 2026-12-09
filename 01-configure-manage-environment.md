@@ -475,10 +475,3 @@ For organizations with **multiple Entra ID tenants** (e.g., after mergers):
 | Automatically remove guests who stop signing in | **Access review** of inactive guest users (Microsoft Entra ID Governance) |
 | Let a user chat with someone in another org | **External access** (federation) |
 | Deploy settings to 50 Teams phones at once | **Configuration profiles** in Teams admin center |
-
----
-
-[← Previous: Teams Fundamentals](/ms-700-study-notes/00-teams-fundamentals/){: .btn .btn-outline .fs-5 .mr-2 }
-[Next → 02 — Teams, Channels, Chats & Apps](/ms-700-study-notes/02-teams-channels-chats-apps/){: .btn .btn-primary .fs-5 }
-
-[🏠 Home](/ms-700-study-notes/){: .btn .btn-outline .fs-3 }

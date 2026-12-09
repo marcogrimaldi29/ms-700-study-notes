@@ -255,9 +255,3 @@ Get-CsOnlineUser -Filter {Department -eq "Sales"} | Grant-CsTeamsMeetingPolicy -
 | 📞 Teams Phone Docs | [Teams Phone Documentation](https://learn.microsoft.com/en-us/MicrosoftTeams/what-is-phone-system-in-office-365) |
 | 🔒 Teams Security | [Security & Compliance in Teams](https://learn.microsoft.com/en-us/MicrosoftTeams/security-compliance-overview) |
 | 📊 CQD Guide | [Call Quality Dashboard](https://learn.microsoft.com/en-us/MicrosoftTeams/turning-on-and-using-call-quality-dashboard) |
-
----
-
-[← Previous: Monitor, Report & Troubleshoot](/ms-700-study-notes/04-monitor-report-troubleshoot/){: .btn .btn-outline .fs-5 .mr-2 }
-
-[🏠 Home](/ms-700-study-notes/){: .btn .btn-outline .fs-3 }
